@@ -2,15 +2,15 @@
   "compilerOptions": {
     "experimentalDecorators": true,
     "jsx": "react",
-    "module": "commonjs",
+    "module": "esnext",
     "moduleResolution": "node",
     "noImplicitAny": true,
     "target": "es2015",
     "declaration": true,
     "downlevelIteration": true,
     "lib": ["es2017", "dom"],
-    "types": ["node"]
+    "types": ["node", "mocha"]
   },
   "include": ["./src/*"],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules","test", "**/*.test.ts"]
 }
